@@ -1,0 +1,5 @@
+Las personas en la actualidad desean encontrar formas de entretenimiento, a pesar de que en estos dias ya se han creado distintos juegos y muy amenos, pero despues de un tiempo se ha notado que las personas se aborrecen de esos juegos y van en busqueda de otros. Por lo tanto, este mercado va a ser uno de los mejores mercados; por lo tanto como primer proyecto se ha solicitado realizar un juego donde podra entretener a los clientes y que se pueda jugar como competencia entre dos personas, para que de esta manera sea mucho mas entretenido. Esto por medio de diferentes computadores.
+
+La creacion de juegos como es de notar se necesita de una interfaz, por lo que uno de los retos presentados es la investigacion acerca de este lenguaje y como implementar nuevos conceptos vistos en clases o que se debean buscar, como lo son las librerias a usar para las diferentes fases a crear.
+
+Aparte, el juego debe cumplir con ciertos requisitos solicitados; tal es el caso de la lista de listas para simular la malla de juego e implementando los diferentes patrones de diseños para un funcionamiento más eficiente dependiendo del que se le desea dar
