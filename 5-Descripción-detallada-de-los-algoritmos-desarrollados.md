@@ -20,7 +20,7 @@ onGame()
 
 Sample
 
-Game_Controller
+Game_Controller: es una clase la cual esta un poco del manejo de la interfaz en ella, como lo es la del juego.
 
 Game_Controller()
 
@@ -43,6 +43,17 @@ endVali(): verifica que la selección del segundo punto haya sido dentro del alg
 verif(): recibe una variable del servidor donde dice si la línea que desea crear ya existe o no
 
 drawLine(): verifica que la selección del primer punto haya sido dentro del algún punto
+GameStart:
+esta clase cuenta de un thread que se cumplira siempre que se inicie una conexion con alguno de los jugadores, ahi se llevara tanto la comunicacion como la logica del juego y estara en constante comunicacion con el cliente para estar actualizando su pantalla;
+
+ClientPull
+Clase donde cuenta con un thread que estara solicitando informacion para actualizar su pantalla y enviandola a los diferentes metodos necesariso para que se pueda actualizar o que necesiten de estos elementos.
+
+ThreadedEcho 
+Aqui se acepta la solicitud de conexion de los diferentes clientes que desean jugar y crea un hilo con esa conexion 
+
+Queue
+Clase que realiza una cola para el manejo de jugadores en espera
 
 **Vertices **
 
